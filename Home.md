@@ -1,0 +1,3 @@
+[Salman F Rahman](https://www.crunchbase.com/person/salman-f-rahman#section-overview) (সালমান এফ রহমান) (born 23 May 1951) is a Bangladeshi industrialist. He is the current vice chairman of Beximco Group, one of the largest conglomerates in Bangladesh. Since 2009, he has been serving as the private sector development affairs adviser to the Bangladesh Awami League President Sheikh Hasina. Currently Rahman is acting as the president of several trade bodies including Association of Television Channel Owners (ATCO).
+
+Know more about SFR journey - [www.salmanfrahman.com ](www.salmanfrahman.com )
